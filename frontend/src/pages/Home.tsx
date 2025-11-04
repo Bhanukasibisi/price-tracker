@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Search, TrendingDown, Bell, Shield } from 'lucide-react';
+import { Search, TrendingDown, Shield } from 'lucide-react';
 
 const Home: React.FC = () => {
   return (

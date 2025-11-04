@@ -1,10 +1,10 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useQuery } from 'react-query';
 import { productService, ProductSearchDto } from '../services/productService';
 import { useAuth } from '../hooks/useAuth';
 import toast from 'react-hot-toast';
-import { Search as SearchIcon, Heart, ExternalLink, Star, ShoppingCart } from 'lucide-react';
+import { Search as SearchIcon, Heart, Star, ShoppingCart } from 'lucide-react';
 
 const Search: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
